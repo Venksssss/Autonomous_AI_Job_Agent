@@ -159,3 +159,5 @@ scripts/      dev runner
 The database is not in the repository folder; see [Where the data is](#where-the-data-is).
 
 The full spec is in `AI Job Hunt Agent — Problem Statement & Build Spec.pdf`; `SPEC.md` is the extracted text.
+#   A I _ J O B _ H U N T _ A G E N T  
+ 
