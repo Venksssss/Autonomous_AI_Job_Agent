@@ -3,7 +3,8 @@
   "services": {
     "core-api": {
       "root": "core-api",
-      "framework": "express"
+      "framework": "express",
+      "entrypoint": "src/vercel.ts"
     },
     "dashboard": {
       "root": "dashboard",
