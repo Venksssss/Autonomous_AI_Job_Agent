@@ -1,0 +1,12 @@
+{
+  "0-note": "Public job boards (no key). Each entry was checked against its public API. Add more in Settings, or paste a careers URL.",
+  "boards": [
+    { "name": "Groww", "platform": "greenhouse", "boardToken": "groww" },
+    { "name": "Druva", "platform": "greenhouse", "boardToken": "druva" },
+    { "name": "Zeta", "platform": "lever", "boardToken": "zeta" },
+    { "name": "Sarvam AI", "platform": "ashby", "boardToken": "sarvam" },
+    { "name": "Supabase", "platform": "ashby", "boardToken": "supabase" },
+    { "name": "Linear", "platform": "ashby", "boardToken": "linear" },
+    { "name": "Notion", "platform": "ashby", "boardToken": "notion" }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "apiVersion": "1",
+  "jobs": [
+    {
+      "id": "ash-310",
+      "title": "Associate AI Engineer",
+      "department": "Engineering",
+      "team": "Applied AI",
+      "employmentType": "Intern",
+      "location": "Hyderabad",
+      "secondaryLocations": [],
+      "isRemote": false,
+      "publishedAt": "__AGE_1D__",
+      "isListed": true,
+      "address": {
+        "postalAddress": {
+          "addressLocality": "Hyderabad",
+          "addressRegion": "Telangana",
+          "addressCountry": "India"
+        }
+      },
+      "descriptionHtml": "<p>Vector Labs is hiring an Associate AI Engineer for our applied AI team.</p><p>You will prototype LLM features in Python, evaluate embeddings for search, and help build data pipelines. Familiarity with machine learning basics is required. Freshers with 0-1 years of experience are welcome.</p>",
+      "descriptionPlain": "Vector Labs is hiring an Associate AI Engineer for our applied AI team. You will prototype LLM features in Python, evaluate embeddings for search, and help build data pipelines. Familiarity with machine learning basics is required. Freshers with 0-1 years of experience are welcome.",
+      "jobUrl": "https://jobs.ashbyhq.com/vectorlabs/ash-310",
+      "applyUrl": "https://jobs.ashbyhq.com/vectorlabs/ash-310/application",
+      "compensation": null
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "last_updated": 1796726408,
+    "legal": "Demo fixture modelled on the RemoteOK public API response shape. API Terms of Service: link back to RemoteOK and mention Remote OK as a source."
+  },
+  {
+    "slug": "remote-junior-fullstack-developer-demo-7001",
+    "id": "7001",
+    "epoch": 1796641205,
+    "date": "__AGE_1D__",
+    "company": "Nimbus Works",
+    "company_logo": "",
+    "position": "Junior Full Stack Developer",
+    "tags": ["react", "node", "junior"],
+    "description": "<div>Nimbus Works is hiring a junior full stack developer. You will build features with React and Node.js, write tests with Jest and use PostgreSQL. 0-1 years of experience.</div>",
+    "location": "Worldwide",
+    "salary_min": 0,
+    "salary_max": 0,
+    "apply_url": "https://remoteok.com/remote-jobs/remote-junior-fullstack-developer-demo-7001",
+    "original": true,
+    "logo": "",
+    "url": "https://remoteok.com/remote-jobs/remote-junior-fullstack-developer-demo-7001"
+  },
+  {
+    "slug": "remote-principal-architect-demo-7002",
+    "id": "7002",
+    "epoch": 1796641205,
+    "date": "__AGE_2D__",
+    "company": "Vantage Cloud",
+    "company_logo": "",
+    "position": "Principal Platform Architect",
+    "tags": ["devops", "senior"],
+    "description": "<div>Lead the platform architecture for our Kubernetes fleet. 10+ years of experience required.</div>",
+    "location": "US Only",
+    "salary_min": 180000,
+    "salary_max": 220000,
+    "apply_url": "https://remoteok.com/remote-jobs/remote-principal-architect-demo-7002",
+    "original": true,
+    "logo": "",
+    "url": "https://remoteok.com/remote-jobs/remote-principal-architect-demo-7002"
+  }
+]

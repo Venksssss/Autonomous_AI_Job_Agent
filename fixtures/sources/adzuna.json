@@ -1,0 +1,84 @@
+{
+  "count": 6,
+  "mean": 325000,
+  "results": [
+    {
+      "id": "adz-1001",
+      "title": "Software Engineer Intern",
+      "description": "Acme Labs is hiring a Software Engineer Intern in Hyderabad. You will build REST APIs with Node.js and TypeScript, ship React front-end features, and write SQL queries against PostgreSQL. Docker knowledge is a plus. We welcome graduates from 2027 and 0-1 years of experience.",
+      "redirect_url": "https://www.adzuna.in/details/1001?utm_source=api",
+      "created": "__AGE_1D__",
+      "company": { "display_name": "Acme Labs" },
+      "location": { "display_name": "Hyderabad, Telangana", "area": ["India", "Telangana", "Hyderabad"] },
+      "salary_min": 300000,
+      "salary_max": 420000,
+      "contract_type": "permanent",
+      "category": { "label": "IT Jobs", "tag": "it-jobs" }
+    },
+    {
+      "id": "adz-1002",
+      "title": "Full Stack Developer (Fresher)",
+      "description": "<p>Nimbus Systems is looking for a full stack developer fresher. Build features with <b>React</b>, Node.js and MongoDB. Familiarity with Git and Express is preferred. 0 to 1 years of experience.</p>",
+      "redirect_url": "https://www.adzuna.in/details/1002?utm_source=api",
+      "created": "__AGE_2D__",
+      "company": { "display_name": "Nimbus Systems" },
+      "location": { "display_name": "Bengaluru, Karnataka", "area": ["India", "Karnataka", "Bengaluru"] },
+      "salary_min": 450000,
+      "salary_max": 600000,
+      "contract_type": "permanent",
+      "category": { "label": "IT Jobs", "tag": "it-jobs" }
+    },
+    {
+      "id": "adz-1003",
+      "title": "Senior Software Engineer",
+      "description": "Orbit Corp needs a Senior Software Engineer with 5+ years of experience in distributed systems and Go.",
+      "redirect_url": "https://www.adzuna.in/details/1003?utm_source=api",
+      "created": "__AGE_1D__",
+      "company": { "display_name": "Orbit Corp" },
+      "location": { "display_name": "Hyderabad, Telangana", "area": ["India", "Telangana", "Hyderabad"] },
+      "salary_min": 1800000,
+      "salary_max": 2600000,
+      "contract_type": "permanent",
+      "category": { "label": "IT Jobs", "tag": "it-jobs" }
+    },
+    {
+      "id": "adz-1004",
+      "title": "Backend Developer",
+      "description": "Kite Fintech is hiring a backend developer. You must have 3+ years of experience with Java and Spring Boot. Knowledge of Kafka is a bonus.",
+      "redirect_url": "https://www.adzuna.in/details/1004?utm_source=api",
+      "created": "__AGE_1D__",
+      "company": { "display_name": "Kite Fintech" },
+      "location": { "display_name": "Pune, Maharashtra", "area": ["India", "Maharashtra", "Pune"] },
+      "salary_min": 600000,
+      "salary_max": 900000,
+      "contract_type": "permanent",
+      "category": { "label": "IT Jobs", "tag": "it-jobs" }
+    },
+    {
+      "id": "adz-1005",
+      "title": "AI Engineer Intern",
+      "description": "Lumen AI builds retrieval-augmented assistants. As an AI engineer intern you will work with Python, machine learning pipelines and embeddings. Fully remote. Open to freshers.",
+      "redirect_url": "https://www.adzuna.in/details/1005?utm_source=api",
+      "created": "__AGE_3D__",
+      "company": { "display_name": "Lumen AI" },
+      "location": { "display_name": "Remote", "area": ["India"] },
+      "salary_min": 250000,
+      "salary_max": 350000,
+      "contract_type": "contract",
+      "category": { "label": "IT Jobs", "tag": "it-jobs" }
+    },
+    {
+      "id": "adz-1006",
+      "title": "Marketing Executive",
+      "description": "BrightCo is hiring a marketing executive for social campaigns. Fresh graduates may apply.",
+      "redirect_url": "https://www.adzuna.in/details/1006?utm_source=api",
+      "created": "__AGE_1D__",
+      "company": { "display_name": "BrightCo" },
+      "location": { "display_name": "Mumbai, Maharashtra", "area": ["India", "Maharashtra", "Mumbai"] },
+      "salary_min": 240000,
+      "salary_max": 300000,
+      "contract_type": "permanent",
+      "category": { "label": "Marketing", "tag": "marketing-jobs" }
+    }
+  ]
+}

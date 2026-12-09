@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+coverage/
+.env
+.env.*
+!.env.example
+knowledge/*
+!knowledge/examples/
+!knowledge/README.md
+demo-output/
+data/
+*.log
+.DS_Store
+.vite/

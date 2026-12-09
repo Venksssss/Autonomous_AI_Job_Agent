@@ -1,0 +1,31 @@
+{
+  "description": "A cover letter that cites an employer the candidate never worked for. The grounding check must flag it.",
+  "coverLetter": [
+    {
+      "paragraph": "I am excited to apply for the Software Engineer Intern role. At Google, I led a team that shipped a payments platform used by millions.",
+      "chunkIds": ["00000000-0000-4000-8000-000000000001"]
+    },
+    {
+      "paragraph": "My Campus Helpdesk App uses React, TypeScript and PostgreSQL, which matches your stack.",
+      "chunkIds": ["00000000-0000-4000-8000-000000000001"]
+    },
+    {
+      "paragraph": "I would welcome the chance to bring the same hands-on approach to your team.",
+      "chunkIds": ["00000000-0000-4000-8000-000000000002"]
+    }
+  ],
+  "bullets": [
+    {
+      "text": "Built a full-stack helpdesk app with React, TypeScript and Node.js for my college.",
+      "chunkIds": ["00000000-0000-4000-8000-000000000001"]
+    },
+    {
+      "text": "Wrote REST APIs for ticket creation and status updates backed by PostgreSQL.",
+      "chunkIds": ["00000000-0000-4000-8000-000000000001"]
+    },
+    {
+      "text": "Won second place at a 24-hour college hackathon.",
+      "chunkIds": ["00000000-0000-4000-8000-000000000002"]
+    }
+  ]
+}

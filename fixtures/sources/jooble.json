@@ -1,0 +1,41 @@
+{
+  "totalCount": 3,
+  "jobs": [
+    {
+      "id": 88001,
+      "title": "Full Stack Developer Fresher",
+      "location": "Hyderabad, Telangana",
+      "snippet": "Work on React and Node.js features for our customer dashboards. 0-1 years experience. Strong JavaScript fundamentals required.",
+      "salary": "",
+      "source": "jooble.org",
+      "type": "Full-time",
+      "link": "https://jooble.org/desc/88001",
+      "company": "Nimbus Systems",
+      "updated": "__AGE_1D__"
+    },
+    {
+      "id": 88002,
+      "title": "Junior Data Analyst",
+      "location": "Chennai, Tamil Nadu",
+      "snippet": "Analyse operational data with SQL and Python. Fresh graduates with 0 to 1 years experience are encouraged to apply. Machine learning exposure is a plus.",
+      "salary": "3 - 4 LPA",
+      "source": "jooble.org",
+      "type": "Full-time",
+      "link": "https://jooble.org/desc/88002",
+      "company": "Quanta Analytics",
+      "updated": "__AGE_2D__"
+    },
+    {
+      "id": 88003,
+      "title": "Software Engineer",
+      "location": "London, United Kingdom",
+      "snippet": "Build payment services in TypeScript. Minimum 4 years of experience required.",
+      "salary": "",
+      "source": "jooble.org",
+      "type": "Full-time",
+      "link": "https://jooble.org/desc/88003",
+      "company": "Ledgerline",
+      "updated": "__AGE_1D__"
+    }
+  ]
+}

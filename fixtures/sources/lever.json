@@ -1,0 +1,37 @@
+[
+  {
+    "id": "lev-77a1",
+    "text": "Software Engineering Intern (Remote)",
+    "categories": {
+      "location": "Bengaluru",
+      "team": "Engineering",
+      "department": "Engineering",
+      "commitment": "Intern"
+    },
+    "country": "IN",
+    "workplaceType": "remote",
+    "descriptionPlain": "Helix Robotics builds fleet software for warehouse robots. As a software engineering intern you will work on TypeScript services, write unit tests with Vitest, and help us improve our React operations console. You should have 0 to 1 years of experience and an interest in robotics.",
+    "description": "<div><p>Helix Robotics builds fleet software for warehouse robots.</p><ul><li>TypeScript services</li><li>Unit tests with Vitest</li><li>React operations console</li></ul><p>0 to 1 years of experience.</p></div>",
+    "lists": [],
+    "createdAt": "__AGE_MS_1D__",
+    "hostedUrl": "https://jobs.lever.co/helixrobotics/lev-77a1",
+    "applyUrl": "https://jobs.lever.co/helixrobotics/lev-77a1/apply"
+  },
+  {
+    "id": "lev-77b2",
+    "text": "Principal Platform Engineer",
+    "categories": {
+      "location": "Bengaluru",
+      "team": "Platform",
+      "commitment": "Full-time"
+    },
+    "country": "IN",
+    "workplaceType": "on-site",
+    "descriptionPlain": "Lead our platform team. Minimum 8 years of experience.",
+    "description": "<div><p>Lead our platform team. Minimum 8 years of experience.</p></div>",
+    "lists": [],
+    "createdAt": "__AGE_MS_2D__",
+    "hostedUrl": "https://jobs.lever.co/helixrobotics/lev-77b2",
+    "applyUrl": "https://jobs.lever.co/helixrobotics/lev-77b2/apply"
+  }
+]

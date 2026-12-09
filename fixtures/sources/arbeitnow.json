@@ -1,0 +1,42 @@
+{
+  "links": { "next": null },
+  "meta": { "current_page": 1 },
+  "data": [
+    {
+      "slug": "junior-react-developer-remote-acme-412",
+      "company_name": "Acme Labs",
+      "title": "Junior React Developer (Remote)",
+      "description": "&lt;p&gt;Build React and TypeScript features with a small product team. Work with REST APIs and PostgreSQL. 0-1 years of experience welcome.&lt;/p&gt;",
+      "remote": true,
+      "url": "https://www.arbeitnow.com/jobs/companies/acme-labs/junior-react-developer-remote-acme-412",
+      "tags": ["Development", "React"],
+      "job_types": ["Full-time"],
+      "location": "Remote job",
+      "created_at": "__AGE_S_1D__"
+    },
+    {
+      "slug": "senior-backend-engineer-berlin-998",
+      "company_name": "Rhein Data",
+      "title": "Senior Backend Engineer",
+      "description": "&lt;p&gt;Lead backend services in Go. 6+ years of experience required.&lt;/p&gt;",
+      "remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/rhein-data/senior-backend-engineer-berlin-998",
+      "tags": ["Development"],
+      "job_types": [],
+      "location": "Berlin",
+      "created_at": "__AGE_S_2D__"
+    },
+    {
+      "slug": "software-engineering-intern-remote-commit-220",
+      "company_name": "Commit Studio",
+      "title": "Software Engineering Intern (Remote)",
+      "description": "&lt;p&gt;Learn full stack development with Node.js and Docker. Mentored internship for students.&lt;/p&gt;",
+      "remote": true,
+      "url": "https://www.arbeitnow.com/jobs/companies/commit-studio/software-engineering-intern-remote-commit-220",
+      "tags": ["Internship"],
+      "job_types": ["Internship"],
+      "location": "Remote Germany",
+      "created_at": "__AGE_S_3D__"
+    }
+  ]
+}

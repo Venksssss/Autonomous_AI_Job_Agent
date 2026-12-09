@@ -1,0 +1,29 @@
+{
+  "jobs": [
+    {
+      "id": 4011,
+      "internal_job_id": 9001,
+      "title": "Software Engineer Intern",
+      "updated_at": "__AGE_1D__",
+      "first_published": "__AGE_1D__",
+      "requisition_id": "SWE-INT-2027",
+      "absolute_url": "https://boards.greenhouse.io/acmelabs/jobs/4011",
+      "location": { "name": "Hyderabad, India" },
+      "metadata": [],
+      "content": "&lt;p&gt;Acme Labs is looking for a Software Engineer Intern to join our product team in Hyderabad.&lt;/p&gt;&lt;p&gt;You will build REST APIs with Node.js and TypeScript, ship React front-end features, and write SQL against PostgreSQL. Docker knowledge is a plus.&lt;/p&gt;&lt;p&gt;Requirements: 0-1 years of experience, strong JavaScript fundamentals, and a willingness to learn.&lt;/p&gt;"
+    },
+    {
+      "id": 4012,
+      "internal_job_id": 9002,
+      "title": "Site Reliability Engineer",
+      "updated_at": "__AGE_2D__",
+      "first_published": "__AGE_2D__",
+      "requisition_id": "SRE-07",
+      "absolute_url": "https://boards.greenhouse.io/acmelabs/jobs/4012",
+      "location": { "name": "Bengaluru, India" },
+      "metadata": [],
+      "content": "&lt;p&gt;We need an SRE with 4+ years of experience running Kubernetes at scale.&lt;/p&gt;"
+    }
+  ],
+  "meta": { "total": 2 }
+}

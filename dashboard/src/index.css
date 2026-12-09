@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens: RGB triplets so Tailwind can apply opacity. */
+:root {
+  --app: 246 247 251;
+  --surface: 255 255 255;
+  --surface2: 242 244 250;
+  --line: 224 228 240;
+  --ink: 17 24 39;
+  --mute: 98 106 130;
+  --brand: 79 70 229;
+  --brand-strong: 79 70 229;
+  --violet: 124 58 237;
+  --ok: 22 135 74;
+  --warn: 180 100 6;
+  --bad: 205 35 35;
+  --info: 2 120 190;
+  --shadow: 30 41 80;
+  color-scheme: light;
+}
+.dark {
+  --app: 10 12 21;
+  --surface: 17 20 33;
+  --surface2: 25 29 46;
+  --line: 40 46 70;
+  --ink: 232 235 245;
+  --mute: 148 156 182;
+  --brand: 129 140 248;
+  --brand-strong: 99 102 241;
+  --violet: 167 139 250;
+  --ok: 74 222 128;
+  --warn: 251 191 36;
+  --bad: 248 113 113;
+  --info: 56 189 248;
+  --shadow: 0 0 0;
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    scrollbar-gutter: stable;
+  }
+  body {
+    transition:
+      background-color 200ms ease,
+      color 200ms ease;
+  }
+  :focus-visible {
+    outline: 2px solid rgb(var(--brand));
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  ::selection {
+    background: rgb(var(--brand) / 0.25);
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-line bg-surface p-5 shadow-card transition-colors;
+  }
+  .btn {
+    @apply inline-flex select-none items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border border-line bg-surface px-3 py-1.5 text-sm font-medium text-ink shadow-card transition hover:bg-surface2 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50 disabled:active:scale-100;
+  }
+  .btn-primary {
+    @apply border-transparent bg-gradient-to-br from-brand-strong to-brand-violet text-white shadow-md hover:brightness-110 hover:bg-transparent;
+  }
+  .btn-ghost {
+    @apply border-transparent bg-transparent shadow-none hover:bg-surface2;
+  }
+  .btn-danger {
+    @apply border-bad/40 text-bad hover:bg-bad/10;
+  }
+  .btn-sm {
+    @apply px-2 py-1 text-xs;
+  }
+  .input {
+    @apply w-full rounded-lg border border-line bg-surface px-3 py-1.5 text-sm text-ink placeholder:text-mute/70 transition focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/30;
+  }
+  .input-invalid {
+    @apply border-bad focus:border-bad focus:ring-bad/30;
+  }
+  .label {
+    @apply mb-1 block text-xs font-medium uppercase tracking-wide text-mute;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-xs font-medium;
+  }
+  .skeleton {
+    @apply relative overflow-hidden rounded-md bg-surface2;
+  }
+  .skeleton::after {
+    content: '';
+    @apply absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-ink/5 to-transparent;
+    animation: shimmer 1.4s infinite;
+  }
+  .kbd {
+    @apply inline-flex min-w-[1.4rem] items-center justify-center rounded border border-line bg-surface2 px-1 font-mono text-[11px] text-mute;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

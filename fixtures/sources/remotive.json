@@ -1,0 +1,19 @@
+{
+  "0-legal-notice": "Demo fixture modelled on the Remotive public API response shape.",
+  "job-count": 1,
+  "jobs": [
+    {
+      "id": 552301,
+      "url": "https://remotive.com/remote-jobs/software-dev/junior-full-stack-developer-552301",
+      "title": "Junior Full Stack Developer",
+      "company_name": "Remote Works",
+      "company_logo": "",
+      "category": "Software Development",
+      "job_type": "full_time",
+      "publication_date": "__AGE_2D__",
+      "candidate_required_location": "Worldwide",
+      "salary": "",
+      "description": "<p>Remote Works is hiring a junior full stack developer. You will build features with React and Node.js and write tests with Jest. 0-1 years of experience.</p>"
+    }
+  ]
+}

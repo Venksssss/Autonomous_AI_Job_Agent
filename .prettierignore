@@ -1,0 +1,5 @@
+SPEC.md
+*.pdf
+fixtures/
+knowledge/
+package-lock.json
