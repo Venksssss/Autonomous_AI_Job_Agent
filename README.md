@@ -1,4 +1,4 @@
-# AI Job Hunt Agent 
+# AI Job Hunt Agent
 
 A local agent that finds entry-level tech jobs, ranks them against your resume, drafts a cover letter grounded in your own projects, and sends you a Telegram digest with **Applied / Save / Skip** buttons.
 
@@ -159,6 +159,3 @@ scripts/      dev runner
 The database is not in the repository folder; see [Where the data is](#where-the-data-is).
 
 The full spec is in `AI Job Hunt Agent — Problem Statement & Build Spec.pdf`; `SPEC.md` is the extracted text.
-
-
-
